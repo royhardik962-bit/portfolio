@@ -6,6 +6,10 @@ app = Flask(__name__)
 def index():
     return render_template('index.html')
 
+@app.route('/demo/perfume')
+def perfume_demo():
+    return render_template('perfume_demo.html')
+
 @app.route('/contact', methods=['POST'])
 def contact():
     # Simulate contact form submission

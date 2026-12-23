@@ -1,0 +1,141 @@
+/* Custom Dual-Layer Cursor (Desktop Fine-Pointer Only) */
+.custom-cursor-glow,
+.custom-cursor-dot,
+.custom-cursor-ring {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    border-radius: 50%;
+    opacity: 0;
+    will-change: transform, opacity;
+}
+
+@media (pointer: fine) and (hover: hover) {
+    body.has-custom-cursor,
+    body.has-custom-cursor a,
+    body.has-custom-cursor button,
+    body.has-custom-cursor [role="button"],
+    body.has-custom-cursor input,
+    body.has-custom-cursor textarea,
+    body.has-custom-cursor select {
+        cursor: none !important;
+    }
+
+    body.has-custom-cursor .custom-cursor-glow,
+    body.has-custom-cursor .custom-cursor-dot,
+    body.has-custom-cursor .custom-cursor-ring {
+        display: flex;
+    }
+
+    /* Very faint ambient radial spotlight */
+    .custom-cursor-glow {
+        width: 280px;
+        height: 280px;
+        margin-left: -140px;
+        margin-top: -140px;
+        background: radial-gradient(circle, rgba(201, 169, 110, 0.14) 0%, rgba(255, 255, 255, 0.04) 38%, transparent 70%);
+        z-index: 9998;
+        transition: opacity 0.45s ease;
+    }
+
+    /* Crisp 7px inner dot */
+    .custom-cursor-dot {
+        width: 7px;
+        height: 7px;
+        margin-left: -3.5px;
+        margin-top: -3.5px;
+        background-color: #FFFFFF;
+        mix-blend-mode: difference;
+        z-index: 10002;
+        transition: opacity 0.25s ease, width 0.2s ease, height 0.2s ease, margin 0.2s ease;
+    }
+
+    /* Soft 34px outer ring */
+    .custom-cursor-ring {
+        width: 34px;
+        height: 34px;
+        margin-left: -17px;
+        margin-top: -17px;
+        border: 1.25px solid rgba(255, 255, 255, 0.85);
+        background-color: transparent;
+        mix-blend-mode: difference;
+        align-items: center;
+        justify-content: center;
+        z-index: 10001;
+        transition:
+            opacity 0.28s ease,
+            width 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+            height 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+            margin 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+            border-radius 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+            background-color 0.28s ease,
+            border-color 0.28s ease;
+    }
+
+    .custom-cursor-label {
+        font-family: 'Inter', sans-serif;
+        font-size: 0.62rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #0B0B0C;
+        opacity: 0;
+        transform: scale(0.8);
+        transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+        white-space: nowrap;
+        line-height: 1;
+    }
+
+    /* Visible once mouse enters viewport */
+    body.cursor-visible .custom-cursor-glow,
+    body.cursor-visible .custom-cursor-dot,
+    body.cursor-visible .custom-cursor-ring {
+        opacity: 1;
+    }
+
+    /* Interactive hover (buttons, links, clickables) */
+    body.cursor-hover .custom-cursor-ring {
+        width: 56px;
+        height: 56px;
+        margin-left: -28px;
+        margin-top: -28px;
+        background-color: rgba(255, 255, 255, 0.92);
+        border-color: transparent;
+    }
+
+    body.cursor-hover .custom-cursor-dot {
+        opacity: 0;
+    }
+
+    /* Project card / label pill morph */
+    body.cursor-card .custom-cursor-ring {
+        width: 88px;
+        height: 36px;
+        margin-left: -44px;
+        margin-top: -18px;
+        border-radius: 100px;
+        background-color: #FAF8F3;
+        border-color: transparent;
+        mix-blend-mode: normal;
+        box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+    }
+
+    body.cursor-card .custom-cursor-label {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    body.cursor-card .custom-cursor-dot {
+        opacity: 0;
+    }
+
+    /* Subtle press feedback */
+    body.cursor-down .custom-cursor-ring {
+        width: 26px;
+        height: 26px;
+        margin-left: -13px;
+        margin-top: -13px;
+    }
+}

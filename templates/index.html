@@ -4,9 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hardik Roy — Developer & Builder</title>
+    <title>Hardik Roy — Builder &amp; Designer</title>
     <meta name="description"
-        content="Portfolio of Hardik Roy — Computer Science student, developer and builder exploring web development, AI and digital products.">
+        content="Portfolio of Hardik Roy — building modern websites, mobile apps, and smart automation for growing brands and founders.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,6 +16,7 @@
 
     <!-- Custom CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/cursor.css') }}">
 </head>
 
 <body>
@@ -30,50 +31,50 @@
 
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="nav-left">
+        <a href="#top" class="nav-left">
             <div class="logo">HR</div>
             <span class="nav-name">HARDIK ROY</span>
-        </div>
+        </a>
         <div class="nav-center">
-            <a href="#work">WORK</a>
-            <a href="#about">ABOUT</a>
-            <a href="#skills">SKILLS</a>
-            <a href="#contact">CONTACT</a>
+            <a href="#work" class="nav-link">WORK</a>
+            <a href="#about" class="nav-link">ABOUT</a>
+            <a href="#skills" class="nav-link">CAPABILITIES</a>
+            <a href="#contact" class="nav-link">CONTACT</a>
         </div>
         <div class="nav-right">
             <a href="#contact" class="btn-hire">HIRE ME</a>
         </div>
-        <div class="hamburger">
+        <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
             <span></span>
             <span></span>
-        </div>
+        </button>
     </nav>
 
     <!-- Mobile Menu -->
     <div class="mobile-menu">
         <a href="#work">WORK</a>
         <a href="#about">ABOUT</a>
-        <a href="#skills">SKILLS</a>
+        <a href="#skills">CAPABILITIES</a>
         <a href="#contact">CONTACT</a>
         <a href="#contact" class="btn-hire">HIRE ME</a>
     </div>
 
     <!-- Hero Section -->
-    <section class="hero">
-        <!-- Decorative SVG Arcs (Layer 5) -->
-        <div class="decorative-arc arc-top-left">
+    <section id="top" class="hero">
+        <!-- Decorative SVG Arcs -->
+        <div class="decorative-arc arc-top-left" aria-hidden="true">
             <svg viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="0" cy="0" r="800" stroke="#000000" stroke-width="1.5" stroke-opacity="0.12" />
+                <circle cx="0" cy="0" r="800" stroke="#000000" stroke-width="1.5" stroke-opacity="0.1" />
             </svg>
         </div>
-        <div class="decorative-arc arc-bottom-right">
+        <div class="decorative-arc arc-bottom-right" aria-hidden="true">
             <svg viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="900" cy="900" r="800" stroke="#000000" stroke-width="1.5" stroke-opacity="0.12" />
+                <circle cx="900" cy="900" r="800" stroke="#000000" stroke-width="1.5" stroke-opacity="0.1" />
             </svg>
         </div>
 
-        <!-- Giant Marquee Typography (Layer 3) -->
-        <div class="hero-marquee">
+        <!-- Giant Background Typography Marquee (Parallax Layer) -->
+        <div class="hero-marquee" aria-hidden="true">
             <div class="marquee-track">
                 <span>HARDIK ROY</span>
                 <span>HARDIK ROY</span>
@@ -82,18 +83,16 @@
             </div>
         </div>
 
-        <!-- Foreground Content (Layer 4) -->
+        <!-- Foreground Hero Content -->
         <div class="hero-content">
             <div class="hero-badges">
-                <span class="badge">FULL STACK DEVELOPER</span>
-                <span class="badge">AI / ML ENTHUSIAST</span>
+                <span class="badge">BUILDER &amp; DESIGNER</span>
                 <span class="badge">FOUNDER</span>
             </div>
 
             <div class="hero-intro">
-                <p class="intro-greeting">Hi, I'm Hardik.</p>
-                <p class="intro-desc">Computer Science student, developer and builder focused on creating useful digital
-                    products.</p>
+                <h1 class="intro-greeting">Hi, I'm Hardik.</h1>
+                <p class="intro-desc">I design and build clean websites, mobile apps, and smart tools that help businesses grow.</p>
                 <div class="hero-buttons">
                     <a href="#work" class="btn-primary">VIEW MY WORK</a>
                     <a href="#contact" class="btn-secondary">LET'S CONNECT</a>
@@ -101,315 +100,602 @@
             </div>
         </div>
 
-        <!-- Hero Portrait Image (Layer 5) -->
+        <!-- Hero Portrait Image -->
         <div class="hero-portrait">
-            <img src="{{ url_for('static', filename='images/hardik.png') }}" alt="Hardik Roy — Developer and Builder">
+            <img src="{{ url_for('static', filename='images/hardik.png') }}" alt="Hardik Roy — Builder and Designer">
         </div>
 
-        <!-- Scroll Indicator (Layer 6) -->
-        <div class="scroll-indicator">
+        <!-- Scroll Indicator -->
+        <a href="#work" class="scroll-indicator">
             <span>SCROLL TO EXPLORE</span>
-            <div class="arrow-down">↓</div>
+            <span class="arrow-down" aria-hidden="true">↓</span>
+        </a>
+    </section>
+
+    <!-- Infinite Marquee Strip -->
+    <div class="ticker-strip" aria-label="Services offered">
+        <div class="strip-track">
+            <span>WEBSITES</span>
+            <span class="dot">•</span>
+            <span>APPS</span>
+            <span class="dot">•</span>
+            <span>UI/UX DESIGN</span>
+            <span class="dot">•</span>
+            <span>BRANDING</span>
+            <span class="dot">•</span>
+            <span>AUTOMATION</span>
+            <span class="dot">•</span>
+            <span>DIGITAL PRODUCTS</span>
+            <span class="dot">•</span>
+            <span>WEBSITES</span>
+            <span class="dot">•</span>
+            <span>APPS</span>
+            <span class="dot">•</span>
+            <span>UI/UX DESIGN</span>
+            <span class="dot">•</span>
+            <span>BRANDING</span>
+            <span class="dot">•</span>
+            <span>AUTOMATION</span>
+            <span class="dot">•</span>
+            <span>DIGITAL PRODUCTS</span>
+            <span class="dot">•</span>
+        </div>
+    </div>
+
+    <!-- Dark Contrast Selected Work Section (Bento Grid + Liquid Glass Spotlight) -->
+    <section id="work" class="work-dark">
+        <div class="work-liquid-bg" aria-hidden="true">
+            <span class="work-blob w-blob-1"></span>
+            <span class="work-blob w-blob-2"></span>
+        </div>
+
+        <div class="section-container work-inner">
+            <div class="section-header work-header reveal-up">
+                <div>
+                    <span class="section-eyebrow">SELECTED WORK</span>
+                    <h2 class="section-title">Built to perform.<br>Designed to impress.</h2>
+                </div>
+                <p class="work-header-note">Interactive previews &amp; live builds — click any card to inspect the craft.</p>
+            </div>
+
+            <div class="bento-grid">
+                <!-- Card 1: Featured Wide Card -->
+                <article class="bento-card bento-featured reveal-up" data-cursor="VIEW" data-project="menuflow">
+                    <div class="card-spotlight" aria-hidden="true"></div>
+                    <div class="bento-media">
+                        <div class="mockup mockup-pos">
+                            <div class="mockup-bar">
+                                <span class="m-dot"></span>
+                                <span class="m-dot"></span>
+                                <span class="m-dot"></span>
+                                <span class="m-url">menuflow.app/cafe</span>
+                                <span class="m-live-chip">⚡ 1.4s avg order</span>
+                            </div>
+                            <div class="mockup-body mockup-body-split">
+                                <div class="mockup-panel">
+                                    <div class="m-badge-live"><span class="live-dot-ping"></span> Live Orders</div>
+                                    <div class="m-row m-row-anim"><span>Table 04 — Flat White ×2</span><strong>₹420</strong></div>
+                                    <div class="m-row"><span>Table 07 — Avocado Toast</span><strong>₹380</strong></div>
+                                    <div class="m-row muted"><span>Table 02 — Iced Matcha</span><strong>₹290</strong></div>
+                                </div>
+                                <div class="mockup-phone-mini">
+                                    <div class="m-qr-box">
+                                        <div class="m-qr-grid"></div>
+                                        <div class="m-qr-scanline" aria-hidden="true"></div>
+                                    </div>
+                                    <div class="m-pill-cta">Scan to Order</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-info">
+                        <div class="bento-meta">
+                            <div class="bento-tags">
+                                <span>Web App</span>
+                                <span>Ordering</span>
+                                <span>Hospitality</span>
+                            </div>
+                            <span class="bento-num">01</span>
+                        </div>
+                        <h3>QR Menu &amp; Live Order System for Cafes</h3>
+                        <p>Faster table service and zero paper menus — guests scan, order, and pay in seconds.</p>
+                        <button type="button" class="view-project-pill project-modal-trigger" data-project="menuflow">View Case Study →</button>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="bento-card reveal-up" data-cursor="VIEW" data-project="garva">
+                    <div class="card-spotlight" aria-hidden="true"></div>
+                    <div class="bento-media">
+                        <div class="mockup mockup-ai">
+                            <div class="mockup-bar">
+                                <span class="m-dot"></span>
+                                <span class="m-dot"></span>
+                                <span class="m-dot"></span>
+                                <span class="m-url">garva.ai/insights</span>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="m-score-row">
+                                    <div class="m-score">4.8<small>★</small></div>
+                                    <div class="m-bars">
+                                        <div class="m-bar"><span class="bar-fill" style="--w: 92%"></span></div>
+                                        <div class="m-bar"><span class="bar-fill bar-delay-1" style="--w: 78%"></span></div>
+                                        <div class="m-bar"><span class="bar-fill bar-delay-2" style="--w: 64%"></span></div>
+                                    </div>
+                                </div>
+                                <div class="m-quote">"Auto-replied to 38 guest reviews this week."<span class="ai-caret" aria-hidden="true"></span></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-info">
+                        <div class="bento-meta">
+                            <div class="bento-tags">
+                                <span>AI Tool</span>
+                                <span>Automation</span>
+                            </div>
+                            <span class="bento-num">02</span>
+                        </div>
+                        <h3>AI Review &amp; Customer Automation Tool</h3>
+                        <p>Turns customer feedback into clear insights and instant, on-brand replies.</p>
+                        <button type="button" class="view-project-pill project-modal-trigger" data-project="garva">View Case Study →</button>
+                    </div>
+                </article>
+
+                <!-- Card 3: Aura Noir Luxury Perfume E-Commerce Demo -->
+                <article class="bento-card bento-perfume reveal-up" data-cursor="EXPLORE">
+                    <div class="card-spotlight card-spotlight-gold" aria-hidden="true"></div>
+                    <div class="bento-media bento-media-perfume">
+                        <div class="perfume-preview-frame">
+                            <div class="pp-top">
+                                <span class="pp-wordmark">AURA NOIR</span>
+                                <span class="pp-pill">LIVE DEMO</span>
+                            </div>
+                            <div class="pp-center pp-photo-center">
+                                <img src="{{ url_for('static', filename='images/perfume/oud-noir.jpg') }}" alt="AURA NOIR Oud Noir perfume bottle" class="pp-photo">
+                                <div class="pp-sheen" aria-hidden="true"></div>
+                            </div>
+                            <div class="pp-bottom">
+                                <span>Scented in Silence.</span>
+                                <span class="pp-price">₹4,999</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bento-info">
+                        <div class="bento-meta">
+                            <div class="bento-tags">
+                                <span>E-Commerce</span>
+                                <span>Luxury D2C</span>
+                                <span>Interactive</span>
+                            </div>
+                            <span class="bento-num">03</span>
+                        </div>
+                        <h3>AURA NOIR</h3>
+                        <p>Luxury Fragrance E-Commerce Experience — full editorial storefront with working cart drawer.</p>
+                        <a href="{{ url_for('perfume_demo') }}" class="view-project-pill view-project-gold">Explore Live Demo →</a>
+                    </div>
+                </article>
+            </div>
         </div>
     </section>
 
-    <!-- About Section -->
+    <!-- Liquid Glassmorphic About Section -->
     <section id="about" class="about">
-        <div class="section-container">
-            <h2 class="section-title">ABOUT ME</h2>
+        <!-- Organic Liquid-Morph Background Blobs -->
+        <div class="about-liquid-bg" aria-hidden="true">
+            <span class="liquid-blob blob-a"></span>
+            <span class="liquid-blob blob-b"></span>
+            <span class="liquid-blob blob-c"></span>
+        </div>
 
+        <div class="section-container about-inner">
             <div class="about-grid">
-                <div class="about-text">
-                    <p>Hey, I'm Hardik Roy — a Computer Science student specializing in Artificial Intelligence and
-                        Machine Learning, and a developer who enjoys turning ideas into real products.</p>
-                    <p>I work across web development, mobile applications, backend systems and AI-powered experiences. I
-                        like building practical products that solve real problems rather than just creating demos.</p>
-                    <p>I’m currently focused on improving my development skills, experimenting with AI and building
-                        startup ideas with a strong emphasis on clean design and useful user experiences.</p>
+                <!-- Left Editorial Column + Floating Glass Quote -->
+                <div class="about-lead reveal-up">
+                    <span class="section-eyebrow">ABOUT</span>
+                    <h2 class="section-title">Practical design.<br>Real business value.</h2>
+
+                    <div class="about-float-card">
+                        <p class="about-quote">&ldquo;Good design earns trust in three seconds. Clean engineering keeps it.&rdquo;</p>
+                        <div class="about-quote-meta">
+                            <span class="quote-dot" aria-hidden="true"></span>
+                            <span>Hardik Roy · Founder &amp; Builder</span>
+                        </div>
+                    </div>
+
+                    <div class="about-float-chips">
+                        <span class="float-chip chip-1">CSE · AI &amp; ML</span>
+                        <span class="float-chip chip-2">India · Working Worldwide</span>
+                    </div>
                 </div>
 
-                <div class="about-stats">
-                    <div class="stat-item">
-                        <h3>20+</h3>
-                        <p>YEARS / AGE</p>
+                <!-- Right Liquid-Glass Story Panel -->
+                <div class="about-glass-panel reveal-up">
+                    <div class="about-status-pill">
+                        <span class="status-pulse" aria-hidden="true"></span>
+                        <span>Available for New Projects · 2026</span>
                     </div>
-                    <div class="stat-item">
-                        <h3>10+</h3>
-                        <p>PROJECTS / BUILDS</p>
+
+                    <div class="about-text">
+                        <p>I'm <strong>Hardik Roy</strong> — a Computer Science (AI/ML) student, full-stack developer, and product designer focused on turning ambitious ideas into polished digital products that actually solve problems.</p>
+                        <p>From SaaS dashboards and luxury e-commerce stores to mobile apps and smart AI automation, I blend sharp visual design with reliable engineering — keeping every build fast, simple, and transparent.</p>
                     </div>
-                    <div class="stat-item">
-                        <h3>CSE</h3>
-                        <p>AIML</p>
+
+                    <!-- Mini 3-Step Working Process -->
+                    <div class="about-process">
+                        <div class="process-step">
+                            <span class="p-num">01</span>
+                            <div>
+                                <strong>Discover</strong>
+                                <span>Goals &amp; scope in 1 call</span>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <span class="p-num">02</span>
+                            <div>
+                                <strong>Design &amp; Build</strong>
+                                <span>Weekly live previews</span>
+                            </div>
+                        </div>
+                        <div class="process-step">
+                            <span class="p-num">03</span>
+                            <div>
+                                <strong>Launch</strong>
+                                <span>Fast, tested &amp; ready</span>
+                            </div>
+                        </div>
                     </div>
-                    <div class="stat-item highlight">
-                        <h3>BUILD</h3>
-                        <p>LEARN REPEAT</p>
+
+                    <!-- Focus Pills -->
+                    <div class="about-focus-tags">
+                        <span>SaaS Products</span>
+                        <span>Full-Stack Web</span>
+                        <span>E-Commerce</span>
+                        <span>Mobile Apps</span>
+                        <span>AI / ML</span>
+                        <span>UI/UX Design</span>
                     </div>
+                </div>
+            </div>
+
+            <!-- Upgraded Glass Stat Row -->
+            <div class="about-stats reveal-up">
+                <div class="stat-item">
+                    <h3>10+</h3>
+                    <p>PRODUCTS SHIPPED</p>
+                </div>
+                <div class="stat-item">
+                    <h3>100%</h3>
+                    <p>CUSTOM BUILT</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24h</h3>
+                    <p>FAST RESPONSE</p>
+                </div>
+                <div class="stat-item highlight">
+                    <h3>FAST</h3>
+                    <p>IDEA TO LAUNCH</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- What I Do Section -->
-    <section class="what-i-do">
-        <div class="section-container">
+    <!-- 3D Glassmorphic Capabilities Section -->
+    <section id="skills" class="capabilities">
+        <!-- Ambient floating 3D depth shapes for glass refraction -->
+        <div class="cap-ambient" aria-hidden="true">
+            <span class="cap-orb cap-orb-1"></span>
+            <span class="cap-orb cap-orb-2"></span>
+            <span class="cap-ring"></span>
+        </div>
+
+        <div class="section-container cap-inner">
+            <div class="cap-header reveal-up">
+                <div>
+                    <span class="section-eyebrow">CAPABILITIES</span>
+                    <h2 class="section-title">What I do</h2>
+                </div>
+                <p class="cap-subtitle">End-to-end digital product engineering — from first wireframe and SaaS MVP to luxury e-commerce and smart automation.</p>
+            </div>
+
             <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-num">01</div>
-                    <h3>BUILD</h3>
-                    <p>Turning ideas into functional digital products.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-num">02</div>
-                    <h3>DESIGN</h3>
-                    <p>Creating clean, intuitive and modern user experiences.</p>
-                </div>
-                <div class="service-card">
-                    <div class="service-num">03</div>
-                    <h3>LEARN</h3>
-                    <p>Continuously exploring new technologies, AI and software development.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="section-container">
-            <h2 class="section-title">WHAT I WORK WITH</h2>
-
-            <div class="skills-grid">
-                <!-- Working With -->
-                <div class="skill-card">
-                    <span class="skill-label">Working With</span>
-                    <h4>Python</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Working With</span>
-                    <h4>Java</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Working With</span>
-                    <h4>JavaScript</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Working With</span>
-                    <h4>HTML</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Working With</span>
-                    <h4>CSS</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Working With</span>
-                    <h4>Flask</h4>
-                </div>
-
-                <!-- Building -->
-                <div class="skill-card">
-                    <span class="skill-label">Building</span>
-                    <h4>Flutter</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Building</span>
-                    <h4>Firebase</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Building</span>
-                    <h4>SQL</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Building</span>
-                    <h4>Git</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Building</span>
-                    <h4>GitHub</h4>
-                </div>
-
-                <!-- Learning -->
-                <div class="skill-card">
-                    <span class="skill-label">Learning</span>
-                    <h4>Next.js</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Learning</span>
-                    <h4>Supabase</h4>
-                </div>
-                <div class="skill-card">
-                    <span class="skill-label">Learning</span>
-                    <h4>AI / ML</h4>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="work" class="projects">
-        <div class="section-container">
-            <h2 class="section-title">SELECTED WORK</h2>
-
-            <div class="projects-list">
-
-                <!-- Project 1 -->
-                <div class="project-card">
-                    <div class="project-num">PROJECT 01</div>
-                    <div class="project-content">
-                        <h3>MenuFlow</h3>
-                        <p>QR menu and digital ordering platform concept designed for restaurants and cafés. The goal is
-                            to make menu management and digital ordering simple, modern and scalable.</p>
-                        <div class="project-tech">
-                            <span>Next.js</span>
-                            <span>TypeScript</span>
-                            <span>Supabase</span>
-                            <span>QR</span>
-                            <span>Web</span>
+                <!-- 01 SaaS Product -->
+                <article class="service-card reveal-up" data-tilt>
+                    <div class="card-glare" aria-hidden="true"></div>
+                    <div class="service-top">
+                        <div class="service-icon-3d">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="3" y="3" width="18" height="18" rx="4"></rect>
+                                <path d="M3 9h18"></path>
+                                <path d="M9 21V9"></path>
+                            </svg>
                         </div>
+                        <span class="service-num">01</span>
                     </div>
-                    <div class="project-action">
-                        <a href="#" class="btn-project">VIEW PROJECT</a>
+                    <h3>SaaS Product Development</h3>
+                    <p>Scalable multi-user platforms, subscription dashboards, and launch-ready MVPs engineered for recurring revenue.</p>
+                    <div class="service-tags">
+                        <span>MVP Launch</span>
+                        <span>Dashboards</span>
+                        <span>Subscriptions</span>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 2 -->
-                <div class="project-card">
-                    <div class="project-num">PROJECT 02</div>
-                    <div class="project-content">
-                        <h3>Garva AI Review</h3>
-                        <p>AI-powered restaurant review platform concept designed to help customers discover and
-                            understand restaurant experiences through structured reviews.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                            <span>AI</span>
-                            <span>Web</span>
+                <!-- 02 Full-Stack Developer -->
+                <article class="service-card reveal-up" data-tilt>
+                    <div class="card-glare" aria-hidden="true"></div>
+                    <div class="service-top">
+                        <div class="service-icon-3d">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                                <path d="M2 17l10 5 10-5"></path>
+                                <path d="M2 12l10 5 10-5"></path>
+                            </svg>
                         </div>
+                        <span class="service-num">02</span>
                     </div>
-                    <div class="project-action">
-                        <a href="#" class="btn-project">VIEW PROJECT</a>
+                    <h3>Full-Stack Development</h3>
+                    <p>Complete frontend interfaces, fast backend APIs, secure authentication, databases, and reliable cloud deployment.</p>
+                    <div class="service-tags">
+                        <span>Web Apps</span>
+                        <span>REST APIs</span>
+                        <span>Databases</span>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 3 -->
-                <div class="project-card">
-                    <div class="project-num">PROJECT 03</div>
-                    <div class="project-content">
-                        <h3>KitchenIQ</h3>
-                        <p>Smart kitchen management application concept focused on pantry management, expiry tracking,
-                            recipes and useful kitchen insights.</p>
-                        <div class="project-tech">
-                            <span>Flutter</span>
-                            <span>Firebase</span>
-                            <span>Backend</span>
-                            <span>Mobile</span>
+                <!-- 03 E-Commerce -->
+                <article class="service-card reveal-up" data-tilt>
+                    <div class="card-glare" aria-hidden="true"></div>
+                    <div class="service-top">
+                        <div class="service-icon-3d">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M6 7h12l1 13H5L6 7z"></path>
+                                <path d="M9 7a3 3 0 0 1 6 0"></path>
+                            </svg>
                         </div>
+                        <span class="service-num">03</span>
                     </div>
-                    <div class="project-action">
-                        <a href="#" class="btn-project">VIEW PROJECT</a>
+                    <h3>E-Commerce Solutions</h3>
+                    <p>High-converting D2C storefronts with editorial product showcases, smooth slide-over carts, and seamless checkout flows.</p>
+                    <div class="service-tags">
+                        <span>Luxury D2C</span>
+                        <span>Cart &amp; UX</span>
+                        <span>Payments</span>
                     </div>
-                </div>
+                </article>
 
-                <!-- Project 4 -->
-                <div class="project-card">
-                    <div class="project-num">PROJECT 04</div>
-                    <div class="project-content">
-                        <h3>More Projects</h3>
-                        <p>More experiments, startup ideas and development projects are continuously being built.</p>
+                <!-- 04 Mobile Experiences -->
+                <article class="service-card reveal-up" data-tilt>
+                    <div class="card-glare" aria-hidden="true"></div>
+                    <div class="service-top">
+                        <div class="service-icon-3d">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="6" y="2" width="12" height="20" rx="3"></rect>
+                                <path d="M12 18h.01"></path>
+                            </svg>
+                        </div>
+                        <span class="service-num">04</span>
                     </div>
-                    <div class="project-action">
-                        <a href="#" class="btn-project disabled">COMING SOON</a>
+                    <h3>Mobile App Experiences</h3>
+                    <p>Fluid, native-feeling mobile apps built to deliver effortless daily experiences and keep customers coming back.</p>
+                    <div class="service-tags">
+                        <span>iOS &amp; Android</span>
+                        <span>Flutter</span>
+                        <span>Smooth UX</span>
                     </div>
-                </div>
+                </article>
 
+                <!-- 05 AI & Smart Automation -->
+                <article class="service-card reveal-up" data-tilt>
+                    <div class="card-glare" aria-hidden="true"></div>
+                    <div class="service-top">
+                        <div class="service-icon-3d">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3z"></path>
+                                <path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16z"></path>
+                            </svg>
+                        </div>
+                        <span class="service-num">05</span>
+                    </div>
+                    <h3>AI &amp; Smart Automation</h3>
+                    <p>Custom AI workflows that automate customer reviews, lead follow-ups, and repetitive business operations 24/7.</p>
+                    <div class="service-tags">
+                        <span>AI Tools</span>
+                        <span>Workflows</span>
+                        <span>Chatbots</span>
+                    </div>
+                </article>
+
+                <!-- 06 UI/UX Design & Branding -->
+                <article class="service-card reveal-up" data-tilt>
+                    <div class="card-glare" aria-hidden="true"></div>
+                    <div class="service-top">
+                        <div class="service-icon-3d">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="9"></circle>
+                                <path d="M12 3v18"></path>
+                                <path d="M3 12h18"></path>
+                            </svg>
+                        </div>
+                        <span class="service-num">06</span>
+                    </div>
+                    <h3>UI/UX Design &amp; Branding</h3>
+                    <p>Minimalist, high-trust visual identities, interactive prototypes, and clean design systems that stand out instantly.</p>
+                    <div class="service-tags">
+                        <span>UI / UX</span>
+                        <span>Prototypes</span>
+                        <span>Identity</span>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Experience / Journey Section -->
-    <section class="journey">
-        <div class="section-container">
-            <h2 class="section-title">MY JOURNEY</h2>
-
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-year">2024</div>
-                    <div class="timeline-content">
-                        <p>Started exploring programming and software development.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-year">2025</div>
-                    <div class="timeline-content">
-                        <p>Expanded into web development, Flutter, Firebase, SQL and backend development.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-year">2026</div>
-                    <div class="timeline-content">
-                        <p>Building real-world projects, experimenting with AI and working on startup/product ideas.</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-year current">CURRENTLY</div>
-                    <div class="timeline-content">
-                        <p>Learning, building and turning ideas into products.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
+    <!-- Liquid Glassmorphic Contact Section -->
     <section id="contact" class="contact">
-        <div class="section-container">
-            <div class="contact-header">
-                <h2>LET'S BUILD<br>SOMETHING.</h2>
-                <p>Have an idea, project or opportunity? Let's talk.</p>
+        <!-- Organic Liquid Morphism Background Blobs -->
+        <div class="contact-liquid-bg" aria-hidden="true">
+            <span class="contact-blob c-blob-1"></span>
+            <span class="contact-blob c-blob-2"></span>
+            <span class="contact-blob c-blob-3"></span>
+        </div>
 
-                <div class="contact-links">
-                    <a href="mailto:hello@example.com" class="btn-outline">EMAIL ME</a>
-                    <a href="#" class="btn-outline">LINKEDIN</a>
-                    <a href="#" class="btn-outline">GITHUB</a>
+        <div class="section-container contact-inner">
+            <div class="contact-grid">
+                <!-- Left Column: CTA + Floating Glass Info Card -->
+                <div class="contact-cta reveal-up">
+                    <div class="contact-live-pill">
+                        <span class="status-pulse" aria-hidden="true"></span>
+                        <span>LET'S WORK TOGETHER · REPLIES IN 24H</span>
+                    </div>
+
+                    <h2>Have an idea?<br>Let's build it.</h2>
+                    <p class="contact-sub">Tell me what you're working on — whether it's a SaaS MVP, a full-stack web app, or a luxury e-commerce store.</p>
+
+                    <div class="contact-actions">
+                        <button type="button" class="btn-primary" id="startConvBtn">START A CONVERSATION</button>
+                        <button type="button" class="btn-copy-email" id="copyEmailBtn" data-email="royhardik962@gmail.com">
+                            <span class="copy-label">Copy Email · royhardik962@gmail.com</span>
+                        </button>
+                    </div>
+
+                    <div class="contact-float-info">
+                        <a href="mailto:royhardik962@gmail.com" class="cfi-row">
+                            <span class="cfi-kicker">DIRECT EMAIL</span>
+                            <strong>royhardik962@gmail.com ↗</strong>
+                        </a>
+                        <div class="cfi-divider"></div>
+                        <div class="cfi-row">
+                            <span class="cfi-kicker">FOCUS</span>
+                            <strong>SaaS · Full-Stack · E-Commerce</strong>
+                        </div>
+                    </div>
                 </div>
-            </div>
 
-            <div class="contact-form-container">
-                <form id="contactForm" class="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" name="name" placeholder="Name" required>
+                <!-- Right Column: Frosted Glass Form Card -->
+                <div class="contact-form-container reveal-up" id="contactFormWrap">
+                    <div class="form-card-head">
+                        <h3>Send a quick brief</h3>
+                        <span>No jargon, no pressure — just your idea.</span>
                     </div>
-                    <div class="form-group">
-                        <input type="email" id="email" name="email" placeholder="Email" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" name="message" placeholder="Message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-submit">SEND MESSAGE</button>
-                    <div id="formStatus" class="form-status"></div>
-                </form>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Tell me briefly about your project, timeline, or idea..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">SEND MESSAGE →</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- Copy Toast -->
+    <div id="copyToast" class="copy-toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+    <!-- Frosted Glass Project Case Study Modal -->
+    <div class="project-modal-overlay" id="projectModalOverlay" aria-hidden="true">
+        <div class="project-modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+            <button type="button" class="pm-close" id="pmClose" aria-label="Close case study">×</button>
+            <span class="pm-eyebrow" id="pmTag">CASE STUDY</span>
+            <h3 id="pmTitle">Project Title</h3>
+            <p class="pm-summary" id="pmSummary"></p>
+
+            <div class="pm-metrics" id="pmMetrics"></div>
+
+            <div class="pm-grid">
+                <div class="pm-box">
+                    <span class="pm-box-label">THE CHALLENGE</span>
+                    <p id="pmChallenge"></p>
+                </div>
+                <div class="pm-box">
+                    <span class="pm-box-label">THE SOLUTION</span>
+                    <p id="pmSolution"></p>
+                </div>
+            </div>
+
+            <div class="pm-actions">
+                <button type="button" class="btn-primary pm-cta" id="pmBuildSimilar">Build Something Like This →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Heavy Liquid Glassmorphic Footer -->
     <footer class="footer">
-        <div class="section-container">
+        <!-- Liquid Morphism Dark Ambient Blobs -->
+        <div class="footer-liquid-bg" aria-hidden="true">
+            <span class="footer-blob f-blob-1"></span>
+            <span class="footer-blob f-blob-2"></span>
+            <span class="footer-blob f-blob-3"></span>
+        </div>
+
+        <div class="section-container footer-inner">
+            <!-- Top Floating Glass CTA Banner -->
+            <div class="footer-glass-cta reveal-up">
+                <div class="fgc-copy">
+                    <span class="fgc-eyebrow">READY WHEN YOU ARE</span>
+                    <h3>Let&rsquo;s build something unforgettable.</h3>
+                    <p>Drop a line at <a href="mailto:royhardik962@gmail.com">royhardik962@gmail.com</a></p>
+                </div>
+                <div class="fgc-actions">
+                    <a href="#contact" class="btn-footer-glow">Start a Project →</a>
+                    <a href="{{ url_for('perfume_demo') }}" class="btn-footer-glass">Aura Noir Demo ↗</a>
+                </div>
+            </div>
+
+            <!-- Main 3-Column Dark Glass Grid -->
             <div class="footer-content">
                 <div class="footer-brand">
-                    <h2>HARDIK ROY</h2>
-                    <p>BUILD • LEARN • CREATE</p>
+                    <div class="footer-logo-row">
+                        <div class="footer-logo-badge">HR</div>
+                        <div>
+                            <h2>HARDIK ROY</h2>
+                            <p class="footer-role">BUILDER • DESIGNER • FOUNDER</p>
+                        </div>
+                    </div>
+                    <p class="footer-tagline">Designing &amp; engineering SaaS platforms, full-stack web apps, and luxury D2C e-commerce experiences.</p>
+                    <div class="footer-status">
+                        <span class="status-pulse" aria-hidden="true"></span>
+                        <span>Available for 2026 Collaborations</span>
+                    </div>
                 </div>
 
-                <div class="footer-links">
-                    <a href="#">GitHub</a>
-                    <a href="#">LinkedIn</a>
-                    <a href="#">Instagram</a>
+                <div class="footer-nav-col">
+                    <span class="footer-col-title">EXPLORE</span>
+                    <nav class="footer-nav-links" aria-label="Footer navigation">
+                        <a href="#work">Selected Work</a>
+                        <a href="#about">About Me</a>
+                        <a href="#skills">Capabilities</a>
+                        <a href="#contact">Contact</a>
+                        <a href="{{ url_for('perfume_demo') }}">Aura Noir Demo</a>
+                    </nav>
+                </div>
+
+                <div class="footer-connect-col">
+                    <span class="footer-col-title">CONNECT</span>
+                    <div class="footer-links">
+                        <a href="mailto:royhardik962@gmail.com" class="footer-pill">Email ↗</a>
+                        <a href="#" class="footer-pill">LinkedIn ↗</a>
+                        <a href="#" class="footer-pill">GitHub ↗</a>
+                        <a href="#" class="footer-pill">Instagram ↗</a>
+                    </div>
                 </div>
             </div>
 
+            <!-- Bottom Bar -->
             <div class="footer-bottom">
-                <p>&copy; 2026 Hardik Roy</p>
+                <p>&copy; 2026 Hardik Roy. Crafted with precision.</p>
+                <a href="#top" class="back-to-top">
+                    <span>Back to top</span>
+                    <span class="btt-arrow" aria-hidden="true">↑</span>
+                </a>
             </div>
         </div>
     </footer>
@@ -420,6 +706,7 @@
 
     <!-- Custom Script -->
     <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/cursor.js') }}"></script>
 </body>
 
 </html>
